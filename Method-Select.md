@@ -12,4 +12,4 @@ Then, we use **ExecuteReader** to execute the query. **ExecuteReader** returns t
 We, then, close the database connection using **ConnectToDatabase** with the parameter *true*.  
 Finally, we return the query result. 
 
-![Flowchart](TODO)
+![](https://github.com/LouisRichard/SQLiteConnectionExample/blob/IMG_WIKI/IMG/FlowChartSelect.png)
