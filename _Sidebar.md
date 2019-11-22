@@ -1,3 +1,4 @@
+* [[:house: Home|Home]]  
 * [Class ExecuteQuery](https://github.com/LouisRichard/SQLiteConnectionExample/wiki/ExecuteQuery)  
   * [Method Select](https://github.com/LouisRichard/SQLiteConnectionExample/wiki/Method-Select)
   * [Method Create](https://github.com/LouisRichard/SQLiteConnectionExample/wiki/Method-Create)
