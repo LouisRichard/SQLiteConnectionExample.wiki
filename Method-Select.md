@@ -11,3 +11,5 @@ Using what **ConnectToDatabase** returns, define the next query to execute using
 Then, we use **ExecuteReader** to execute the query. **ExecuteReader** returns the result of said query.  
 We, then, close the database connection using **ConnectToDatabase** with the parameter *true*.  
 Finally, we return the query result. 
+
+![Flowchart](TODO)
