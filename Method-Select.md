@@ -1,6 +1,6 @@
 This method execute a given select query
 * Parameter
-  * String Query
+  * string query
     * The select query you wish to execute
 * returns
   * SQLiteDataReader 
